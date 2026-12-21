@@ -1,26 +1,26 @@
-# Таулан Теунаев
+# Taulan Teunaev
 
-**CTO · ведущий разработчик · разработка с ИИ-агентами (Claude Code)**
+**CTO · Lead Software Engineer · AI Agent Development and Orchestration**
 
-Больше 10 лет в разработке: корпоративные системы, встраиваемые системы и автоматизация агрокомплексов в ОАЭ, где руководил командой из трёх инженеров. Сейчас строю продукты на ИИ-агентах. Владелец семейного производства домашней обуви: часть программ ниже каждый день работает на нём.
+I have more than a decade of experience building enterprise software, embedded systems and automation for agricultural facilities. In the UAE, I led a team of three engineers. Today I build products with AI agents. I also own a family business that manufactures slippers, where we use several of these tools every day.
 
-## Проекты
+## Projects
 
-| Проект | Что делает | Стек |
+| Project | What it does | Technology |
 |---|---|---|
-| **ReelReply** · [reelreply.app](https://reelreply.app) | ИИ отвечает клиентам в директ Instagram: по кодовому слову под рилсом пишет человеку, дальше разговор ведёт агент. SaaS с изоляцией клиентов в PostgreSQL, 487 автотестов, прошёл проверку Meta (Advanced Access). | Next.js, TypeScript, PostgreSQL (RLS), Node.js |
-| **Amiral** | Рабочее место продавца Wildberries и Ozon: полный цикл маркировки «Честный знак», подпись ГОСТ, печать DataMatrix на термопринтер, отчёты. ИИ-агент рекламы с лимитами в коде. | Node.js, PowerShell 7, КриптоПро, API WB / Ozon / ГИС МТ |
-| **CourtScribe** | Протокол судебного заседания по записям 8 микрофонов: Whisper на GPU → фильтр галлюцинаций → разбор наводок → роли говорящих → протокол .docx. | Python, FastAPI, Faster-Whisper (CUDA), React |
-| **NestCut** | Раскладка лекал для лазерного раскроя: перебор на видеокарте, результат сразу в CorelDRAW. В производстве: −6 % ткани на каждом раскрое. | Python, PyTorch CUDA, Shapely |
-| **tapuli.ru** · [tapuli.ru](https://tapuli.ru) | Сайт бренда домашних тапочек со своей аналитикой. | Astro, TypeScript, Umami |
-| **SLT CAMP** · [slt-camp.ru](https://slt-camp.ru) | Лендинг делового форума в горах Архыза на 100 участников. | React, Vite, GSAP, three.js |
+| **ReelReply** · [reelreply.app](https://reelreply.app) | When someone comments with a keyword on an Instagram Reel, ReelReply sends a direct message and an AI agent handles the conversation. The SaaS platform isolates tenant data in PostgreSQL, has 487 automated tests and passed Meta App Review for Advanced Access. | Next.js, TypeScript, PostgreSQL (RLS), Node.js |
+| **Amiral** | A workspace for Wildberries and Ozon sellers. It handles product traceability through Chestny Znak, GOST digital signatures, thermal Data Matrix printing and reports. The advertising agent operates within limits enforced in code. | Node.js, PowerShell 7, CryptoPro, Wildberries, Ozon and GIS MT APIs |
+| **CourtScribe** | Turns recordings from eight courtroom microphones into hearing minutes. It transcribes audio on a GPU, filters hallucinations, resolves microphone bleed, identifies speaker roles and exports a Word document. | Python, FastAPI, Faster-Whisper (CUDA), React |
+| **NestCut** | Searches for efficient laser-cutting layouts on a GPU and sends the result to CorelDRAW. In production, it reduced fabric use by 6% per cut. | Python, PyTorch (CUDA), Shapely |
+| **tapuli.ru** · [tapuli.ru](https://tapuli.ru) | A slipper brand website with its own analytics. | Astro, TypeScript, Umami |
+| **SLT CAMP** · [slt-camp.ru](https://slt-camp.ru) | Landing page for a business forum for 100 participants in the mountains of Arkhyz. | React, Vite, GSAP, three.js |
 
-Код проектов — в закрытых репозиториях. Доступ к нужному открываю по запросу.
+These projects are in private repositories. Access is available on request.
 
-## Как работаю
+## How I work
 
-Ставлю задачи людям и ИИ-агентам так, чтобы результат проверялся тестами и цифрами. Параллельные сессии Claude Code на нескольких компьютерах с обменом задачами, правила проектов (CLAUDE.md), хуки, навыки, MCP; рискованные действия агентов ограничены кодом, а не промптом.
+I define tasks for engineers and AI agents around outcomes we can verify with tests and measurements. I coordinate concurrent Claude Code sessions across multiple computers using shared tasks, project instructions, hooks, skills and MCP. Code enforces limits on high-risk agent actions.
 
-## Связь
+## Contact
 
 taulanio09@gmail.com
